@@ -12,7 +12,8 @@ APP=""
 echo "NeoInsel wird gebaut. Das kann ein paar Minuten dauern ..."
 
 if xcodebuild -project NeoInsel.xcodeproj -target NeoInsel -configuration Release \
-        SYMROOT="$BUILD/sym" OBJROOT="$BUILD/obj" build > "$LOG" 2>&1; then
+        SYMROOT="$BUILD/sym" OBJROOT="$BUILD/obj" \
+        CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= build > "$LOG" 2>&1; then
     APP="$BUILD/sym/Release/NeoInsel.app"
 else
     echo

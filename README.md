@@ -22,7 +22,7 @@ Eine kleine Mac-App, die die Dynamic Island des iPhones auf dem MacBook nachbild
 1. Projekt herunterladen.
 2. `NeoInsel installieren.command` doppelklicken.
 
-Das Skript baut die App, legt sie in den Programme-Ordner und ins Dock und startet sie. Alternativ `NeoInsel.xcodeproj` in Xcode öffnen und dort starten.
+Das Skript baut die App, legt sie in den Programme-Ordner und ins Dock und startet sie. Alternativ `NeoInsel.xcodeproj` in Xcode öffnen, unter „Signing & Capabilities“ das eigene Team wählen und dort starten.
 
 Die Einstellungen stecken hinter dem Zahnrad in der aufgeklappten Insel.
 
