@@ -10,3 +10,4 @@ build/
 # Lokales
 build-log.txt
 _to_delete/
+*.zip

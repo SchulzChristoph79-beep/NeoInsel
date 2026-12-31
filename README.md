@@ -12,17 +12,15 @@ Eine kleine Mac-App, die die Dynamic Island des iPhones auf dem MacBook nachbild
 - **System:** Akku, Netzteil, Lautstärke, Helligkeit und Wahl der Tonausgabe
 - **Ablage:** bis zu fünf Dateien griffbereit halten
 
-## Voraussetzungen
-
-- macOS 14.4 oder neuer
-- Xcode
-
 ## Installation
 
-1. Projekt herunterladen.
-2. `NeoInsel installieren.command` doppelklicken.
+NeoInsel läuft ab macOS 14.4.
 
-Das Skript baut die App, legt sie in den Programme-Ordner und ins Dock und startet sie. Alternativ `NeoInsel.xcodeproj` in Xcode öffnen, unter „Signing & Capabilities“ das eigene Team wählen und dort starten.
+1. `NeoInsel.zip` unter [Releases](../../releases/latest) herunterladen und öffnen.
+2. `NeoInsel` in den Ordner **Programme** ziehen und starten.
+3. Die Berechtigungen für Kalender, Standort und die Steuerung von Musik und Browser erlauben. Jede davon ist freiwillig, ohne sie fehlt nur die jeweilige Funktion.
+
+Die App ist signiert und von Apple notarisiert.
 
 Die Einstellungen stecken hinter dem Zahnrad in der aufgeklappten Insel.
 
@@ -32,6 +30,10 @@ Die Einstellungen stecken hinter dem Zahnrad in der aufgeklappten Insel.
 - Spielstände kommen von OpenLigaDB. Übertragen wird nur die gewählte Liga.
 - Vorschaubilder von YouTube-Videos werden von YouTube geladen.
 - Termine bleiben auf dem Mac.
+
+## Selbst bauen
+
+Dafür wird Xcode gebraucht. `NeoInsel installieren.command` baut die App, legt sie in den Programme-Ordner und ins Dock und startet sie. Alternativ `NeoInsel.xcodeproj` in Xcode öffnen, unter „Signing & Capabilities“ das eigene Team wählen und dort starten.
 
 ## Datenquellen
 
