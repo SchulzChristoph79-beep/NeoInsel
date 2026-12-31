@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Lokales
+build-log.txt
+_to_delete/
+*.zip
+Bildschirmfoto*
